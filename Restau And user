@@ -1,0 +1,71 @@
+class Restaurant:
+    def __init__(self, name, cuisine_type):
+        self.name = name
+        self.cuisine_type = cuisine_type
+        self.number_served = 0
+
+    def describe_restaurant(self):
+        print("Nama Restaurant :", self.name)
+        print("Jenis Masakan :", self.cuisine_type)
+
+    def open_restaurant(self):
+        print(self.name, "sekarang buka")
+
+    def set_number_served(self, number):
+        self.number_served = number
+
+    def increment_number_served(self, additional):
+        self.number_served += additional
+
+from restaurant import Restaurant
+
+# membuat instance restaurant
+resto1 = Restaurant("indian", "spice garden")
+resto2 = Restaurant("italian","pasta house")
+resto3 = Restaurant("american","burger corner")
+
+# menampilkan informasi
+resto1.describe_restaurant()
+print() 
+
+resto2.describe_restaurant()
+print()
+
+resto3.describe_restaurant()
+print()
+
+# menampilkan jumlah pelanggan awal
+print("Jumlah pelanggan:", resto1.number_served)
+
+# mengubah jumlah pelanggan
+resto1.set_number_served(20)
+print("Jumlah pelanggan setelah diubah:", resto1.number_served)
+
+# menambah jumlah pelanggan
+resto1.increment_number_served(5)i
+print("Jumlah pelanggan setelah ditambah:", resto1.number_served)
+
+class User:
+    def __init__(self, username):
+        self.username = username
+        self.login_attempts = 0
+
+    def increment_login_attempts(self):
+        self.login_attempts += 1
+
+    def reset_login_attempts(self):
+        self.login_attempts = 0
+
+from user import User
+
+user1 = User("Habibur")
+
+user1.increment_login_attempts()
+user1.increment_login_attempts()
+user1.increment_login_attempts()
+
+print("Login attempts:", user1.login_attempts)
+
+user1.reset_login_attempts()
+
+print("Login attempts setelah reset:", user1.login_attempts)
